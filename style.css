@@ -1,0 +1,429 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #111b27;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.app-wrapper {
+    width: 100%;
+    max-width: 420px;
+    padding: 16px;
+    padding-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.username {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.balance-container {
+    display: flex;
+    gap: 8px;
+}
+
+.balance-badge {
+    background: linear-gradient(135deg, #1d3b5a, #0c1e30);
+    color: #38ef7d;
+    border: 1px solid #2a527a;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.pencil-badge {
+    color: #ff9f43;
+    border-color: #7a522a;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff !important;
+    cursor: pointer;
+}
+
+.btn-blue-bright { background: linear-gradient(135deg, #2a9df4, #1572b6); }
+.btn-blue-dark { background-color: #1e364d; }
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 22px 0 10px 0;
+}
+
+.section-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #9cb0c1;
+}
+
+.btn-icon {
+    background: #182838;
+    border: 1px solid #284460;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #284460;
+    background: #182838;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.lobbies-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.empty-state {
+    color: #8a9ba8;
+    text-align: center;
+    padding: 15px;
+    background-color: #182838;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.player-online-card, .duel-card {
+    background-color: #182838;
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Баннер ивента */
+.event-banner {
+    background: linear-gradient(135deg, #2c1a4d, #120924);
+    border: 2px solid #ff9f43;
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(255, 159, 67, 0.2);
+}
+
+.event-subtitle {
+    font-size: 12px;
+    color: #ff9f43;
+    margin-top: 4px;
+    font-weight: 600;
+}
+
+.event-desc {
+    font-size: 13px;
+    color: #cbb8e3;
+    margin-top: 8px;
+}
+
+.event-balance-box {
+    margin-top: 12px;
+    background: rgba(0,0,0,0.3);
+    padding: 8px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #38ef7d;
+}
+
+/* Магазин скинов */
+.shop-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.shop-card {
+    background: linear-gradient(135deg, #182838, #101c28);
+    border: 1px solid #264361;
+    padding: 14px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.event-card {
+    border: 1px solid #ff9f43;
+    background: linear-gradient(135deg, #241933, #150e21);
+}
+
+.event-owned {
+    border: 1px solid #ff9f43;
+    background: linear-gradient(135deg, #21352a, #101c28);
+}
+
+.skin-icons {
+    font-size: 24px;
+    margin-top: 4px;
+}
+
+/* Красивый профиль */
+.profile-card-fancy {
+    background: linear-gradient(145deg, #1a2c3f, #111d2b);
+    border: 1px solid #2a4766;
+    border-radius: 20px;
+    padding: 24px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+.profile-avatar-container {
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #2a9df4, #0052d4);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    border: 3px solid #38ef7d;
+}
+
+.profile-tag {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff9f43;
+    color: #111;
+    font-weight: 800;
+    font-size: 10px;
+    padding: 3px 10px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.profile-title {
+    font-size: 22px;
+    font-weight: 800;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.level-box {
+    width: 100%;
+    background: #101a26;
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.level-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #a0b3c6;
+    margin-bottom: 6px;
+}
+
+.progress-bar-bg {
+    width: 100%;
+    height: 8px;
+    background: #1f3347;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #2a9df4, #38ef7d);
+    border-radius: 4px;
+    transition: width 0.4s ease;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+
+.stat-item {
+    background: #101a26;
+    padding: 12px 8px;
+    border-radius: 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-val {
+    font-size: 16px;
+    font-weight: 800;
+    color: #38ef7d;
+}
+
+.stat-label {
+    font-size: 11px;
+    color: #8a9ba8;
+    margin-top: 2px;
+}
+
+/* Колесо жеребьёвки */
+.wheel-container {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin: 30px auto 10px auto;
+}
+
+.wheel-pointer {
+    position: absolute;
+    top: -15px; left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    color: #38ef7d;
+    z-index: 10;
+}
+
+.wheel {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 4px solid #2a9df4;
+    position: relative;
+    overflow: hidden;
+    background: conic-gradient(#182838 0deg 180deg, #264361 180deg 360deg);
+}
+
+.wheel-sector {
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.sector-x { left: 0; }
+.sector-o { right: 0; }
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.cell {
+    aspect-ratio: 1;
+    background-color: #182838;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    cursor: pointer;
+}
+
+.status-text {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.page-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Модалки */
+.modal {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 100;
+}
+
+.modal-content {
+    background-color: #182838;
+    padding: 20px;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.hidden { display: none !important; }
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background-color: #101c28;
+    display: flex;
+    justify-content: space-around;
+    padding: 8px 0;
+    border-top: 1px solid #1c2b3c;
+}
+
+.nav-btn {
+    background: none;
+    border: none;
+    color: #64788a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.nav-btn.active { color: #2a9df4; }
+.nav-icon { font-size: 18px; }
+.text-center { text-align: center; }
+
